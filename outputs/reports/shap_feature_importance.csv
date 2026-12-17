@@ -1,0 +1,57 @@
+Feature,Importance
+num__tenure,1.111692298996366
+num__MonthlyCharges,0.3610937059064331
+cat__InternetService_Fiber optic,0.33770188101896587
+cat__InternetService_DSL,0.31398051947600153
+num__TotalServices,0.2107866984034393
+num__TotalCharges,0.20514690791207932
+cat__TenureGroup_Medium,0.192705142554389
+cat__TenureGroup_Long-term,0.16627541379409044
+cat__ContractRisk_Low,0.14889918797273466
+cat__Contract_Two year,0.14889918797273466
+cat__PaperlessBilling_No,0.14621094655802747
+cat__Contract_Month-to-month,0.1296795822097112
+cat__ContractRisk_High,0.1296795822097112
+cat__MultipleLines_No,0.12941168748611523
+cat__Dependents_Yes,0.1031056297898072
+cat__OnlineSecurity_No,0.0997179430395832
+cat__PaymentMethod_Electronic check,0.09236381224638796
+cat__OnlineSecurity_Yes,0.09076922105110277
+num__AverageMonthlySpend,0.0876835927918358
+cat__TechSupport_No,0.08431028479442153
+cat__StreamingMovies_No,0.08329060312802156
+cat__StreamingTV_No,0.08077303851861138
+cat__Partner_No,0.07970108630671477
+cat__TechSupport_Yes,0.0773010430120868
+cat__StreamingTV_No internet service,0.07658575993929355
+cat__TechSupport_No internet service,0.07658575993929355
+cat__OnlineSecurity_No internet service,0.07658575993929355
+cat__InternetService_No,0.07658575993929355
+cat__StreamingMovies_No internet service,0.07658575993929355
+cat__DeviceProtection_No internet service,0.07658575993929355
+cat__OnlineBackup_No internet service,0.07658575993929355
+cat__gender_Female,0.0746122642976747
+cat__StreamingMovies_Yes,0.07344421947641613
+cat__StreamingTV_Yes,0.06946395158777512
+cat__ChargeCategory_High,0.06462432097752824
+cat__TenureGroup_New,0.06310237235722944
+cat__gender_Male,0.06243295925600239
+num__SeniorCitizen,0.06022645395247829
+cat__PaymentMethod_Bank transfer (automatic),0.05809889988923946
+cat__Partner_Yes,0.05731684283876331
+cat__PaymentMethod_Credit card (automatic),0.05627151270144692
+cat__OnlineBackup_Yes,0.04834391652464895
+cat__PhoneService_Yes,0.04382720436697384
+cat__OnlineBackup_No,0.043371055611260576
+cat__ChargeCategory_Low,0.041957354997514004
+cat__PaymentMethod_Mailed check,0.038757768493828976
+cat__Contract_One year,0.03391209806210648
+cat__ContractRisk_Medium,0.03391209806210648
+cat__MultipleLines_Yes,0.028664707824349954
+cat__PaperlessBilling_Yes,0.022949399143492526
+cat__DeviceProtection_Yes,0.016767232032252912
+cat__PhoneService_No,0.01526518937803652
+cat__MultipleLines_No phone service,0.01526518937803652
+cat__Dependents_No,0.012404305696977902
+cat__ChargeCategory_Medium,0.00843354687963075
+cat__DeviceProtection_No,0.0050392670782234816
