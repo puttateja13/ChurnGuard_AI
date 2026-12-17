@@ -1,0 +1,34 @@
+
+{
+  "industry": "telecom",
+  "display_name": "Telecommunications",
+  "target_column": "Churn",
+  "customer_id_column": "customerID",
+  "numeric_features": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "categorical_features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "risk_thresholds": {
+    "low": 40,
+    "high": 70
+  }
+}
